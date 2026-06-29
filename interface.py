@@ -36,3 +36,5 @@ if uploaded_file is not None:
     st.write(
     "Predicted Digit:",
     predicted_digit)
+
+
